@@ -20,3 +20,7 @@ jobs:
         run: npm ci
       - name: Build storefront
         run: npm run build
+      - name: Verify committed distribution is reproducible
+        run: |
+          git diff --exit-code -- dist
+          test -z "$(git status --porcelain --untracked-files=all -- dist)"
