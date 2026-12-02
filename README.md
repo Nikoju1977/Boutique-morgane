@@ -77,3 +77,7 @@ Les fonctions de tarot et de lithothérapie sont des contenus culturels ou symbo
 Morgane medium is a static storefront with local request preparation, optional cultural tools and configurable services. A separately configured Worker and D1 database provide settings administration with revision checks. No payment processing or automated booking was established in the inspected commercial components. Hosting identity and authorization boundaries require qualification. Existing component credits and licenses remain applicable. No new runtime or commercial validation was performed.
 
 [Notice de droits](LICENSE.md) : droits réservés pour les contributions originales concernées ; les licences spécifiques et droits tiers prévalent.
+
+## Distribution reproductible — 2 décembre 2026
+
+La racine est la source de référence pour la vitrine statique ; `dist/` est la distribution générée pour Sites et le Worker. Ne pas modifier manuellement les copies ni retirer ce dossier sans vérifier les deux modes de publication. Après une modification, exécuter `npm run build` puis vérifier `git diff -- dist` et enregistrer les changements générés avec les sources. La CI contrôle désormais que la reconstruction ne modifie aucun fichier versionné de `dist` et ne crée aucun fichier non suivi. Ce contrôle ne valide pas les services d'hébergement ni les transactions commerciales.
